@@ -1,0 +1,38 @@
+3:"$Sreact.fragment"
+4:"/kimono-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/kimono-demo/_next/static/chunks/17t6ogmsut_12.js"
+e:"/kimono-demo/_next/static/chunks/1ol44yb-l7sx6.js"
+f:"/kimono-demo/_next/static/chunks/3_ixemjxksw9e.js"
+10:I[22016,["$4","$d","$e","$f"],""]
+11:"$Sreact.view_transition"
+12:I[5500,["$4","$d","$e","$f"],"Image"]
+13:I[40648,["$4","$d","$e","$f"],"AddButton"]
+19:"ViewportBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$4"],"$1b"]
+1d:"$Sreact.suspense"
+1e:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-5 pt-8 pb-24 lg:px-12 lg:pt-14 lg:pb-32","children":[["$","h1",null,{"className":"text-[clamp(3rem,6.5vw,6rem)]","children":"Appetizers"}],["$","p",null,{"className":"mt-5 mb-10 lg:mb-14","children":["$","$L10",null,{"href":"/menu/","className":"btn-line","children":"See the whole menu"}]}],["$","ul",null,{"className":"dish-grid","children":[["$","li","spring-roll-1-pc",{"data-dish":true,"className":"dish-card relative flex flex-col ","children":[["$","$11",null,{"name":"plate-spring-roll-1-pc","share":"morph","default":"none","children":["$","$L12",null,{"data-plate":true,"src":"/kimono-demo/dishes/spring-roll-1-pc.webp","alt":"","width":640,"height":560,"draggable":false,"unoptimized":false,"loading":"eager","sizes":"(min-width: 64rem) 18rem, (min-width: 48rem) 33vw, 50vw","className":"dish-plate"}]}],false,["$","div",null,{"className":"@container","children":["$","h2",null,{"className":"text-lg/tight font-bold tracking-tight lg:text-[1.375rem]/tight","children":["$","$L10",null,{"href":"/spring-roll-1-pc/","className":"after:absolute after:inset-0","children":"Spring Roll (1 pc)"}]}]}],"","$undefined",["$","div",null,{"className":"mt-auto flex items-center justify-between pt-3","children":[["$","p",null,{"className":"text-lg font-semibold tabular-nums","children":"$$1.95"}],["$","$L13",null,{"slug":"spring-roll-1-pc","name":"Spring Roll (1 pc)","className":"relative z-10"}]]}]]}],["$","li","fried-chicken-wings",{"data-dish":true,"className":"dish-card relative flex flex-col ","children":[["$","$11",null,{"name":"plate-fried-chicken-wings","share":"morph","default":"none","children":["$","$L12",null,{"data-plate":true,"src":"/kimono-demo/dishes/fried-chicken-wings.webp","alt":"","width":640,"height":560,"draggable":false,"unoptimized":false,"loading":"eager","sizes":"(min-width: 64rem) 18rem, (min-width: 48rem) 33vw, 50vw","className":"dish-plate"}]}],false,["$","div",null,{"className":"@container","children":["$","h2",null,{"className":"text-lg/tight font-bold tracking-tight lg:text-[1.375rem]/tight","children":["$","$L10",null,{"href":"/fried-chicken-wings/","className":"after:absolute after:inset-0","children":"Fried Chicken Wings"}]}]}],"","$undefined",["$","div",null,{"className":"mt-auto flex items-center justify-between pt-3","children":[["$","p",null,{"className":"text-lg font-semibold tabular-nums","children":"$$11.50"}],["$","$L13",null,{"slug":"fried-chicken-wings","name":"Fried Chicken Wings","className":"relative z-10"}]]}]]}],["$","li","kimonos-fried-wonton",{"data-dish":true,"className":"dish-card relative flex flex-col ","children":[["$","$11",null,{"name":"plate-kimonos-fried-wonton","share":"morph","default":"none","children":["$","$L12",null,{"data-plate":true,"src":"/kimono-demo/dishes/kimonos-fried-wonton.webp","alt":"","width":640,"height":560,"draggable":false,"unoptimized":false,"loading":"eager","sizes":"(min-width: 64rem) 18rem, (min-width: 48rem) 33vw, 50vw","className":"dish-plate"}]}],false,["$","div",null,{"className":"@container","children":["$","h2",null,{"className":"text-lg/tight font-bold tracking-tight lg:text-[1.375rem]/tight","children":["$","$L10",null,{"href":"/kimonos-fried-wonton/","className":"after:absolute after:inset-0","children":"Kimono’s Fried Wonton"}]}]}],"","$undefined",["$","div",null,{"className":"mt-auto flex items-center justify-between pt-3","children":[["$","p",null,{"className":"text-lg font-semibold tabular-nums","children":"$$7.50"}],["$","$L13",null,{"slug":"kimonos-fried-wonton","name":"Kimono’s Fried Wonton","className":"relative z-10"}]]}]]}],["$","li","french-fries",{"data-dish":true,"className":"dish-card relative flex flex-col ","children":[["$","$11",null,{"name":"plate-french-fries","share":"morph","default":"none","children":["$","$L12",null,{"data-plate":true,"src":"/kimono-demo/dishes/french-fries.webp","alt":"","width":640,"height":560,"draggable":false,"unoptimized":false,"loading":"eager","sizes":"(min-width: 64rem) 18rem, (min-width: 48rem) 33vw, 50vw","className":"dish-plate"}]}],false,["$","div",null,{"className":"@container","children":["$","h2",null,{"className":"text-lg/tight font-bold tracking-tight lg:text-[1.375rem]/tight","children":"$L14"}]}],"","$undefined","$L15"]}]]}]]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"appetizers","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"c","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":262144,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#eedcb2"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Appetizers | Kimono's Chinese Takeout"}],["$","meta","1",{"name":"description","content":"Chinese takeout at 440 Niagara Street in Welland. Order online and pick it up in about 15 minutes."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/kimono-demo/favicon.ico?favicon.1c3ivzatnfyqx.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/kimono-demo/icon.png?icon.1149gghushdhw.png","sizes":"192x192","type":"image/png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/kimono-demo/apple-icon.png?apple-icon.0_9j5451s5aci.png","sizes":"180x180","type":"image/png"}],["$","$L1e","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"iublN65zZ9kaFMVghnH4Q"}
+21:I[97367,["$4"],"OutletBoundary"]
+14:["$","$L10",null,{"href":"/french-fries/","className":"after:absolute after:inset-0","children":"French Fries"}]
+15:["$","div",null,{"className":"mt-auto flex items-center justify-between pt-3","children":[["$","p",null,{"className":"text-lg font-semibold tabular-nums","children":"$$7.00"}],["$","$L13",null,{"slug":"french-fries","name":"French Fries","className":"relative z-10"}]]}]
+16:["$","script","script-0",{"src":"/kimono-demo/_next/static/chunks/3_ixemjxksw9e.js","async":true}]
+17:["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+20:true
+9:300
+22:null
+9:C
+b:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+18:"$undefined"

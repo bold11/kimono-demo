@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/kimono-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/kimono-demo/_next/static/chunks/17t6ogmsut_12.js"
+c:"/kimono-demo/_next/static/chunks/1ol44yb-l7sx6.js"
+d:"/kimono-demo/_next/static/chunks/37jxat8ofjost.js"
+e:I[11552,["$4","$b","$c","$d"],"Takeout"]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-5 pt-8 pb-20 lg:px-12 lg:pb-28","children":[["$","h1",null,{"id":"way-title","className":"mb-8 text-[clamp(3rem,6.5vw,6rem)]","children":"Pickup or delivery?"}],["$","$Le",null,{"names":{"spring-roll-1-pc":"Spring Roll (1 pc)","fried-chicken-wings":"Fried Chicken Wings","kimonos-fried-wonton":"Kimono’s Fried Wonton","french-fries":"French Fries","wonton-soup":"Wonton Soup","consomme-soup":"Consomme Soup","egg-drop-soup":"Egg Drop Soup","chicken-rice-soup":"Chicken Rice Soup","chicken-noodle-soup":"Chicken Noodle Soup","cantonese-chow-mein":"Cantonese Chow Mein","moo-goo-gai-ping":"Moo Goo Gai Ping","cantonese-lo-mein":"Cantonese Lo Mein","shrimp-szechuan":"Shrimp Szechuan","dai-dop-voy":"Dai Dop Voy","breaded-fresh-shrimp-with-lemon-sauce":"Breaded Fresh Shrimp with Lemon Sauce","shredded-beef-szechuan":"Shredded Beef Szechuan","beef-tan-due-a-la-peking":"Beef Tan Due a La Peking","fried-fresh-shrimp-with-green-pepper":"Fried Fresh Shrimp with Green Pepper","kimonos-special":"Kimono’s Special","fried-fresh-shrimp-with-lobster-sauce":"Fried Fresh Shrimp with Lobster Sauce","fried-fresh-shrimp-with-tomato-sauce":"Fried Fresh Shrimp with Tomato Sauce","so-chow-nut-chicken":"So Chow Nut Chicken","dinner-for-two":"Dinner for Two","dinner-for-three":"Dinner for Three","dinner-for-four":"Dinner for Four","dinner-for-five":"Dinner for Five","dinner-for-six":"Dinner for Six","dinner-for-eight":"Dinner for Eight","beef-with-broccoli":"Beef with Broccoli","shanghai-fried-noodles":"Shanghai Fried Noodles","beef-with-green-peppers":"Beef with Green Peppers","beef-with-mushrooms":"Beef with Mushrooms","singapore-fried-vermicelli":"Singapore Fried Vermicelli","honey-garlic-pork-spareribs":"Honey Garlic Pork Spareribs","beef-with-bok-choy":"Beef with Bok Choy","fried-chicken-wings-with-black-bean-sauce":"Fried Chicken Wings with Black Bean Sauce","honey-garlic-chicken-balls":"Honey Garlic Chicken Balls","curried-chicken":"Curried Chicken","honey-garlic-chicken-wings":"Honey Garlic Chicken Wings","sweet-and-sour-chicken-ball":"Sweet and Sour Chicken Ball","general-tao-chicken":"General Tao Chicken","sesame-chicken":"Sesame Chicken","lemon-chicken":"Lemon Chicken","sweet-and-sour-pork":"Sweet and Sour Pork","sweet-and-sour-shrimp":"Sweet and Sour Shrimp","chicken-chop-suey":"Chicken Chop Suey","chicken-lo-mein":"Chicken Lo Mein","beef-mixed-vegetables":"Beef Mixed Vegetables","chicken-chow-mein":"Chicken Chow Mein","beef-chop-suey":"Beef Chop Suey","soy-lo-mein":"Soy Lo Mein","beef-chow-mein":"Beef Chow Mein","shrimp-chop-suey":"Shrimp Chop Suey","pork-chop-suey":"Pork Chop Suey","chicken-mixed-vegetables":"Chicken Mixed Vegetables","mushroom-chop-suey":"Mushroom Chop Suey","pork-chow-mein":"Pork Chow Mein","mushroom-chow-mein":"Mushroom Chow Mein","shrimp-chow-mein":"Shrimp Chow Mein","bbq-pork-egg-foo-young":"BBQ Pork Egg Foo Young","chicken-egg-foo-young":"Chicken Egg Foo Young","shrimp-egg-foo-young":"Shrimp Egg Foo Young","mushroom-egg-foo-young":"Mushroom Egg Foo Young","kimonos-egg-foo-young":"Kimono’s Egg Foo Young","beef-vegetables-with-almonds":"Beef Vegetables with Almonds","mixed-vegetables-with-almonds":"Fried Mixed Vegetables with Almonds","chicken-vegetables-with-almonds":"Chicken Vegetables with Almonds","bbq-pork-vegetables-with-almonds":"BBQ Pork Vegetables with Almonds","chicken-fried-rice":"Chicken Fried Rice","shrimp-fried-rice":"Shrimp Fried Rice","kimonos-fried-rice":"Kimono’s Fried Rice","pork-fried-rice":"Pork Fried Rice","beef-fried-rice":"Beef Fried Rice","mushroom-fried-rice":"Mushroom Fried Rice","vegetable-fried-rice":"Vegetable Fried Rice","combination-a":"Combination A","combination-b":"Combination B","combination-c":"Combination C","combination-d":"Combination D","coca-cola":"Coca Cola"}}],"$Lf"]}],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+2:[["children",{"s":"checkout","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#eedcb2"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Checkout | Kimono's Chinese Takeout"}],["$","meta","1",{"name":"description","content":"Chinese takeout at 440 Niagara Street in Welland. Order online and pick it up in about 15 minutes."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/kimono-demo/favicon.ico?favicon.1c3ivzatnfyqx.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/kimono-demo/icon.png?icon.1149gghushdhw.png","sizes":"192x192","type":"image/png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/kimono-demo/apple-icon.png?apple-icon.0_9j5451s5aci.png","sizes":"180x180","type":"image/png"}],["$","$L18","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"iublN65zZ9kaFMVghnH4Q"}
+1b:I[22016,["$4","$b","$c","$d"],""]
+1c:I[97367,["$4"],"OutletBoundary"]
+f:["$","p",null,{"className":"mt-12","children":["Your order stays saved on this device."," ",["$","$L1b",null,{"href":"/menu/","className":"btn-line whitespace-nowrap","children":"Back to the menu"}]]}]
+10:["$","script","script-0",{"src":"/kimono-demo/_next/static/chunks/37jxat8ofjost.js","async":true}]
+11:["$","$L1c",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+1a:true
+9:300
+1d:null
+9:C
+7:"$undefined"
+19:"$undefined"
+12:"$undefined"

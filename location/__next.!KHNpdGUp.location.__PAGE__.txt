@@ -1,0 +1,28 @@
+3:"$Sreact.fragment"
+4:"/kimono-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/kimono-demo/_next/static/chunks/17t6ogmsut_12.js"
+c:"/kimono-demo/_next/static/chunks/1ol44yb-l7sx6.js"
+d:I[38178,["$4","$b","$c"],"StoreStatus"]
+e:I[97367,["$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","section",null,{"aria-labelledby":"visit-title","className":"grid bg-white lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]","children":[["$","div",null,{"className":"flex flex-col justify-center px-5 py-20 lg:py-28 lg:pr-10 lg:pl-[max(3rem,calc((100vw-90rem)/2+3rem))]","children":[["$","h1",null,{"id":"visit-title","className":"text-[clamp(2.75rem,5vw,4.75rem)]","children":"Come and get it."}],["$","address",null,{"className":"mt-8 font-display text-2xl leading-snug font-semibold not-italic lg:text-3xl","children":["440 Niagara Street",["$","br",null,{}],"Welland, Ontario"," ","L3C 1L5"]}],["$","p",null,{"className":"mt-6","children":[["$","$Ld",null,{}],["$","br",null,{}],"Every day, 11 am to 8 pm. Pickup here, or"," ",["$","a",null,{"href":"https://www.ubereats.com/ca/store/kimonos/aKhL9M72Q1CytQKi64iMwA","target":"_blank","rel":"noreferrer","className":"font-semibold underline decoration-2 underline-offset-4","children":"delivery on Uber Eats"}],"."]}],["$","div",null,{"className":"mt-8 flex flex-wrap items-center gap-x-6 gap-y-3","children":[["$","a",null,{"href":"https://www.google.com/maps/dir/?api=1&destination=440+Niagara+St+Welland+ON+L3C+1L5","target":"_blank","rel":"noreferrer","className":"btn btn-lg","children":"Get directions"}],["$","a",null,{"href":"tel:+19057881818","className":"py-2 font-semibold underline decoration-2 underline-offset-6","children":"905-788-1818"}]]}]]}],["$","div",null,{"className":"relative min-h-96 overflow-clip bg-champagne lg:min-h-160","children":[["$","div",null,{"className":"absolute top-1/2 left-1/2 aspect-[1000/738] min-h-full min-w-full -translate-x-1/2 -translate-y-1/2","role":"img","aria-label":"Street map: Kimono’s is on Niagara Street, just south of Thorold Road","children":[["$","img",null,{"src":"/kimono-demo/_next/static/media/map.1axqs15mbokiz.svg","alt":"","loading":"lazy","className":"absolute inset-0 size-full"}],["$","span",null,{"className":"absolute font-display text-[0.9375rem] font-semibold whitespace-nowrap max-sm:hidden top-[70%] left-[48%] origin-center -translate-x-1/2 -rotate-90 rounded-full bg-soy px-3 text-champagne","children":"Niagara Street"}],["$","span",null,{"className":"absolute font-display text-[0.9375rem] font-semibold whitespace-nowrap max-sm:hidden top-[45.7%] left-[24%] -translate-y-1/2 rounded-full bg-white px-3","children":"Thorold Road"}],["$","span",null,{"className":"absolute top-[48.8%] left-[50.2%] -translate-1/2","children":[["$","span",null,{"className":"block size-5 rounded-full border-[5px] border-white bg-soy shadow-[0_2px_8px_rgb(43_26_18/0.5)]"}],["$","span",null,{"className":"absolute top-full left-1/2 mt-2 -translate-x-1/2 rounded-full bg-white px-5 py-3 sm:top-1/2 sm:left-full sm:mt-0 sm:ml-2 sm:translate-x-0 sm:-translate-y-1/2 shadow-[0_10px_24px_rgb(94_48_0/0.35)]","children":["$","span",null,{"className":"logo-mark block w-32"}]}]]}]]}],["$","a",null,{"href":"https://www.openstreetmap.org/copyright","target":"_blank","rel":"noreferrer","className":"absolute right-0 bottom-0 bg-white/85 px-2 py-1 text-xs","children":"Map data © OpenStreetMap contributors"}]]}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+2:[["children",{"s":"location","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#eedcb2"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Find us | Kimono's Chinese Takeout"}],["$","meta","1",{"name":"description","content":"Chinese takeout at 440 Niagara Street in Welland. Order online and pick it up in about 15 minutes."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/kimono-demo/favicon.ico?favicon.1c3ivzatnfyqx.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/kimono-demo/icon.png?icon.1149gghushdhw.png","sizes":"192x192","type":"image/png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/kimono-demo/apple-icon.png?apple-icon.0_9j5451s5aci.png","sizes":"180x180","type":"image/png"}],["$","$L16","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"iublN65zZ9kaFMVghnH4Q"}
+10:null
+18:true
+9:300
+9:C
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
